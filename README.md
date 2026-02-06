@@ -22,9 +22,11 @@ Saturar la tabla de vecinos de un switch Cisco mediante la inyección masiva de 
 ## Evidencias
 <img width="804" height="213" alt="CDP" src="https://github.com/user-attachments/assets/cdec433b-27ff-4582-99f2-dd68ed1d6d45" />
 Podemos ver como la tabla esta vacia antes del ataque
-![Ejecutando Programa](Code.PNG)
+
+<img width="390" height="96" alt="Code" src="https://github.com/user-attachments/assets/2c98bf97-6917-4791-b1dc-f5d8de848ca2" />
 Aqui estamos ejecutando el script
-![Tabla Inundada](Poisoned.PNG)
+
+<img width="1279" height="894" alt="Poisoned" src="https://github.com/user-attachments/assets/29bde888-b033-4ead-abda-bf21d4be3403" />
 Aqui ya vemos la tabla de vecinos llena de los mensajes que enviamos con el script
 
 ## Video Demostrativo
