@@ -19,7 +19,13 @@ Saturar la tabla de vecinos de un switch Cisco mediante la inyección masiva de 
 * Desactivar CDP en puertos de usuario: `no cdp enable`.
 * Desactivar el protocolo globalmente: `no cdp run`.
 
+##Topologia Utilizada para el ejemplo
+
+<img width="718" height="736" alt="Topologia" src="https://github.com/user-attachments/assets/bda500ab-5130-4a8c-90c1-ce61eb924d22" />
+
 ## Evidencias
+
+
 <img width="804" height="213" alt="CDP" src="https://github.com/user-attachments/assets/cdec433b-27ff-4582-99f2-dd68ed1d6d45" />
 
 Podemos ver como la tabla esta vacia antes del ataque
