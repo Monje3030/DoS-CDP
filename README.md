@@ -8,7 +8,7 @@ Saturar la tabla de vecinos de un switch Cisco mediante la inyección masiva de 
 * **Gateway/Router:** 192.168.10.1
 * **Atacante (Kali):** 192.168.10.3
 * **Interfaz:** eth0
-* **VLAN:** 99
+* **VLAN:** 10
 * **MAC Multicast:** 01:00:0c:cc:cc:cc
 
 ## Requisitos
