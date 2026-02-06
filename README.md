@@ -1,2 +1,23 @@
-# Dos-CDP
+# Ataque DoS sobre CDP (Cisco Discovery Protocol)
 Script de Denegacion de Servicio (DOS) sobre el protocolo CDP de Cisco
+
+## Objetivo del Script
+Saturar la tabla de vecinos de un switch Cisco mediante la inyección masiva de identidades falsas, agotando los recursos de memoria y CPU del equipo.
+
+## Topología y Parámetros
+* **Gateway/Router:** 192.168.10.1
+* **Atacante (Kali):** 192.168.10.3
+* **Interfaz:** eth0
+* **VLAN:** 99
+* **MAC Multicast:** 01:00:0c:cc:cc:cc
+
+## Requisitos
+* Python 3 y Scapy instalado.
+* Ejecutar con privilegios de Root (`sudo`).
+
+## Medidas de Mitigación
+* Desactivar CDP en puertos de usuario: `no cdp enable`.
+* Desactivar el protocolo globalmente: `no cdp run`.
+
+## Video Demostrativo
+https://youtu.be/1A07QzB9X30
